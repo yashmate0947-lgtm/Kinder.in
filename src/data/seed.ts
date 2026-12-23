@@ -146,17 +146,29 @@ export const ALL_PROFILES: Profile[] = [
   },
 ];
 
+export const LOOKING_FOR_OPTIONS: string[] = [
+  'A long-term relationship',
+  'Dating thoughtfully',
+  'New friends & slow conversations',
+  'Still figuring it out',
+];
+
 export const INITIAL_USER_PROFILE: UserProfile = {
   name: 'Maya Chen',
   age: 29,
   city: 'San Francisco, CA',
+  neighborhood: 'Inner Sunset',
   shortLocation: 'San Francisco',
   occupation: 'Editorial Illustrator',
+  lookingFor: 'Dating thoughtfully',
   bio: 'Illustrator and plant collector who finds calm in sunlit paper studios, long neighborhood walks, and unhurried dinners.',
   photo: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_11.00.48_AM_6ac769db.jpeg',
+  photos: ['/assets/aistudio/WhatsApp_Image_2026-12-23_at_11.00.48_AM_6ac769db.jpeg'],
   tags: ['Botanical Sketching', 'Ceramics', 'Museum Days'],
   promptQ: 'My ideal slow Sunday',
   promptA: 'Sketching in the botanical garden, grabbing cardamom buns, and reading until the lamps come on.',
+  secondaryPromptQ: 'Somewhere in the city I always return to',
+  secondaryPromptA: 'The quiet corner table near the window at the neighborhood bookshop when it starts to rain.',
   ageMin: 26,
   ageMax: 38,
   maxDistanceMiles: 25,

@@ -27,6 +27,22 @@ function loadInitialState(): AppState {
     if (!raw) return INITIAL_STATE;
     const parsed = JSON.parse(raw) as Partial<AppState>;
     if (!parsed || typeof parsed !== 'object') return INITIAL_STATE;
+    const migratedPhoto =
+      !parsed.userProfile?.photo ||
+      parsed.userProfile.photo === '/src/assets/images/portrait_user_1798002642097.jpg'
+        ? INITIAL_STATE.userProfile.photo
+        : parsed.userProfile.photo;
+    const savedPhotos = Array.isArray(parsed.userProfile?.photos)
+      ? parsed.userProfile.photos
+          .filter((item): item is string => typeof item === 'string' && item.length > 0)
+          .map((item) =>
+            item === '/src/assets/images/portrait_user_1798002642097.jpg'
+              ? INITIAL_STATE.userProfile.photo
+              : item
+          )
+      : [];
+    const migratedPhotos = savedPhotos.length > 0 ? savedPhotos : [migratedPhoto];
+
     return {
       passedIds: Array.isArray(parsed.passedIds) ? parsed.passedIds : INITIAL_STATE.passedIds,
       likedIds: Array.isArray(parsed.likedIds) ? parsed.likedIds : INITIAL_STATE.likedIds,
@@ -38,11 +54,8 @@ function loadInitialState(): AppState {
       userProfile: {
         ...INITIAL_STATE.userProfile,
         ...(parsed.userProfile ?? {}),
-        photo:
-          !parsed.userProfile?.photo ||
-          parsed.userProfile.photo === '/src/assets/images/portrait_user_1798002642097.jpg'
-            ? INITIAL_STATE.userProfile.photo
-            : parsed.userProfile.photo,
+        photo: migratedPhotos[0],
+        photos: migratedPhotos,
       },
     };
   } catch {
@@ -63,12 +76,16 @@ export default function App() {
   const [inspectedProfile, setInspectedProfile] = useState<Profile | null>(null);
   const [mutualMatchBanner, setMutualMatchBanner] = useState<Profile | null>(null);
   const [history, setHistory] = useState<HistoryEntry[]>([]);
+  const [storageWarning, setStorageWarning] = useState<string | null>(null);
 
   useEffect(() => {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      setStorageWarning(null);
     } catch {
-      // Ignore storage quota errors gracefully
+      setStorageWarning(
+        'Browser storage is nearly full. Consider removing a photo or using a smaller image.'
+      );
     }
   }, [state]);
 
@@ -313,6 +330,7 @@ export default function App() {
         <ProfileView
           userProfile={state.userProfile}
           onSaveProfile={handleSaveProfile}
+          storageWarning={storageWarning}
         />
       )}
 
