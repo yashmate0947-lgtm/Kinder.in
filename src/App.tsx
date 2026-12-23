@@ -38,6 +38,11 @@ function loadInitialState(): AppState {
       userProfile: {
         ...INITIAL_STATE.userProfile,
         ...(parsed.userProfile ?? {}),
+        photo:
+          !parsed.userProfile?.photo ||
+          parsed.userProfile.photo === '/src/assets/images/portrait_user_1798002642097.jpg'
+            ? INITIAL_STATE.userProfile.photo
+            : parsed.userProfile.photo,
       },
     };
   } catch {
@@ -69,10 +74,10 @@ export default function App() {
 
   useEffect(() => {
     const titles: Record<AppView, string> = {
-      discover: 'Discover — Kindred',
-      matches: 'Matches — Kindred',
-      messages: 'Messages — Kindred',
-      profile: 'Profile — Kindred',
+      discover: 'Discover — findadate',
+      matches: 'Matches — findadate',
+      messages: 'Messages — findadate',
+      profile: 'Profile — findadate',
     };
     document.title = titles[activeView];
   }, [activeView]);

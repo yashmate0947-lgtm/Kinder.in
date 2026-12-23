@@ -41,7 +41,7 @@ export function Sidebar({
             className="px-3 flex items-center gap-2 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-md"
           >
             <span className="font-headline text-headline-md text-charcoal whitespace-nowrap shrink-0">
-              Kindred
+              findadate
             </span>
           </button>
 

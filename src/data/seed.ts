@@ -153,7 +153,7 @@ export const INITIAL_USER_PROFILE: UserProfile = {
   shortLocation: 'San Francisco',
   occupation: 'Editorial Illustrator',
   bio: 'Illustrator and plant collector who finds calm in sunlit paper studios, long neighborhood walks, and unhurried dinners.',
-  photo: '/src/assets/images/portrait_user_1798002642097.jpg',
+  photo: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_11.00.48_AM_6ac769db.jpeg',
   tags: ['Botanical Sketching', 'Ceramics', 'Museum Days'],
   promptQ: 'My ideal slow Sunday',
   promptA: 'Sketching in the botanical garden, grabbing cardamom buns, and reading until the lamps come on.',

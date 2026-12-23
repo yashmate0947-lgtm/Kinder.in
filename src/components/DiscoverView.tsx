@@ -271,7 +271,7 @@ export function DiscoverView({
               You’ve seen everyone nearby for now
             </h1>
             <p className="font-body text-body-lg text-warm-gray text-pretty max-w-md">
-              Kindred introduces a small, quiet set of people each day. You can revisit profiles you passed on or check in on your matches.
+              findadate introduces a small, quiet set of people each day. You can revisit profiles you passed on or check in on your matches.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               {canUndo && (
