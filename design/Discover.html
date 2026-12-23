@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover — Kindred</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6ccfd9e84d2d9219===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#FAF9F6',
+        'on-background': '#1C1C1E',
+        'surface': '#FFFFFF',
+        'on-surface': '#1C1C1E',
+        'surface-muted': '#F3F1EC',
+        'on-surface-variant': '#6E6E73',
+        'charcoal': '#1C1C1E',
+        'warm-gray': '#6E6E73',
+        'hairline': '#EAEAEA',
+        'terracotta': '#C86D51',
+        'terracotta-deep': '#97472E',
+        'on-terracotta-deep': '#FFFFFF',
+        'terracotta-tint': '#FFEDE8',
+        'on-terracotta-tint': '#5B1A05',
+        'primary': '#97472E',
+        'on-primary': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#006B5D',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+
+  <div class="min-h-screen flex bg-background">
+    <!-- Slim Left Navigation Rail -->
+    <aside class="w-56 shrink-0 bg-surface border-r border-hairline min-h-screen flex flex-col justify-between py-8 px-5">
+      <div class="flex flex-col gap-10">
+        <a href="../discover-feed/DiscoverFeed.html" class="px-3 flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-md">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-charcoal">Kindred</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-1.5">
+          <a href="../discover-feed/DiscoverFeed.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-full bg-terracotta-tint text-on-terracotta-tint transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg text-terracotta-deep" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Discover</span>
+          </a>
+
+          <a href="../matches/Matches.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-full text-warm-gray hover:text-charcoal hover:bg-surface-muted transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Matches</span>
+          </a>
+
+          <a href="../messages/Messages.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-full text-warm-gray hover:text-charcoal hover:bg-surface-muted transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat_bubble</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Messages</span>
+          </a>
+
+          <a href="../user-profile/UserProfile.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-full text-warm-gray hover:text-charcoal hover:bg-surface-muted transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Profile</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="px-3">
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-warm-gray">San Francisco</p>
+      </div>
+    </aside>
+
+    <!-- Main Discover Stage -->
+    <main class="flex-1 min-h-screen flex flex-col items-center justify-center px-page-margin py-10">
+      <div class="w-full max-w-4xl flex flex-col items-center gap-8">
+
+        <!-- Single Distraction-Free Profile Card -->
+        <article id="profile-card" class="w-full bg-surface border border-hairline rounded-xl overflow-hidden grid grid-cols-1 md:grid-cols-12">
+          <!-- Left: High-Resolution Portrait -->
+          <div class="md:col-span-5 bg-surface-muted min-h-[460px]">
+            <img id="profile-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrCYVKBfBOu6aWhNFYWtbnTLMlVsSaimsbkGcwFlZ5hxvkn7uTpx0YfWvqLxXjbczd3CIRtsjEV2fvk2WM6oUKJkgs79j3xUqxVym2F50LcIUz7h9BUfXas-w-vH-fbsV63c_FJIw2Bg_-3xZS9SwiUsUOTNjbnD5H20miVSoiBg_rTlEvOZEG5JEONsti-dI-qfZNnx9btULoLF8IGcLgmFCa6V1SHZkhoiwisqxefucPV0Ic453iIN" alt="Portrait of Clara Vance" class="w-full h-full object-cover" data-stitch-original-src="c8c0daaa5a194127===../../images/discover_clara.jpg">
+          </div>
+
+          <!-- Right: Clean Profile Details -->
+          <div class="md:col-span-7 p-8 lg:p-10 flex flex-col justify-between gap-8">
+            <div class="flex flex-col gap-6">
+              <!-- Name, Age, City -->
+              <div class="flex flex-col gap-1.5">
+                <h1 id="profile-name" data-design-text-token="display-lg" class="font-headline text-display-lg text-charcoal text-balance">
+                  Clara Vance, 29
+                </h1>
+                <p id="profile-city" data-design-text-token="body-md" class="font-body text-body-md text-warm-gray">
+                  San Francisco, CA
+                </p>
+              </div>
+
+              <!-- Short Bio -->
+              <p id="profile-bio" data-design-text-token="body-lg" class="font-body text-body-lg text-charcoal text-pretty max-w-prose">
+                Architectural restorer with a soft spot for quiet Sunday mornings, handwritten letters, and neighborhood bookstores that still smell like cedar.
+              </p>
+
+              <!-- 3 Minimal Pill-Shaped Interest Tags -->
+              <div id="profile-tags" class="flex flex-wrap items-center gap-2.5">
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center rounded-full bg-background border border-hairline px-4 py-1.5 font-body text-label-md text-charcoal">
+                  <span data-design-text-token="label-md">Ceramics</span>
+                </button>
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center rounded-full bg-background border border-hairline px-4 py-1.5 font-body text-label-md text-charcoal">
+                  <span data-design-text-token="label-md">Film Photography</span>
+                </button>
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center rounded-full bg-background border border-hairline px-4 py-1.5 font-body text-label-md text-charcoal">
+                  <span data-design-text-token="label-md">Botanical Sketching</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- One Conversation Prompt -->
+            <div class="bg-background border border-hairline rounded-md p-5 flex flex-col gap-2">
+              <span id="profile-prompt-question" data-design-text-token="label-md" class="font-body text-label-md text-warm-gray">
+                My ideal slow Sunday
+              </span>
+              <p id="profile-prompt-answer" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-charcoal text-pretty">
+                Pour-over coffee on the fire escape, a crossword in pencil, and an unhurried walk through Golden Gate Park.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Two Subtle Circular Action Buttons -->
+        <div class="flex items-center justify-center gap-6">
+          <!-- COMPONENT: button-icon -->
+          <button id="btn-pass" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pass" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-surface text-charcoal border border-hairline transition-colors duration-state-change ease-state-change hover:bg-surface-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+
+          <!-- COMPONENT: button-icon-like -->
+          <button id="btn-like" data-component-id="button-icon-like" data-component-type="button" data-component-variant="icon" type="button" aria-label="Like" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-terracotta text-on-terracotta-deep transition-colors duration-state-change ease-state-change hover:bg-terracotta-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+          </button>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="c8c0daaa5a194127===../../images/discover_clara.jpg|||45ae473a5f88e7d6===../../images/discover_julian.jpg">
+    (function () {
+      var profiles = [
+        {
+          name: "Clara Vance, 29",
+          city: "San Francisco, CA",
+          bio: "Architectural restorer with a soft spot for quiet Sunday mornings, handwritten letters, and neighborhood bookstores that still smell like cedar.",
+          photo: "https://lh3.googleusercontent.com/aida/ALJJyrCYVKBfBOu6aWhNFYWtbnTLMlVsSaimsbkGcwFlZ5hxvkn7uTpx0YfWvqLxXjbczd3CIRtsjEV2fvk2WM6oUKJkgs79j3xUqxVym2F50LcIUz7h9BUfXas-w-vH-fbsV63c_FJIw2Bg_-3xZS9SwiUsUOTNjbnD5H20miVSoiBg_rTlEvOZEG5JEONsti-dI-qfZNnx9btULoLF8IGcLgmFCa6V1SHZkhoiwisqxefucPV0Ic453iIN",
+          alt: "Portrait of Clara Vance",
+          tags: ["Ceramics", "Film Photography", "Botanical Sketching"],
+          promptQ: "My ideal slow Sunday",
+          promptA: "Pour-over coffee on the fire escape, a crossword in pencil, and an unhurried walk through Golden Gate Park."
+        },
+        {
+          name: "Julian Mercer, 32",
+          city: "Berkeley, CA",
+          bio: "Furniture maker and amateur cellist. Looking for someone who appreciates long dinners, honest conversation, and coastal fog.",
+          photo: "https://lh3.googleusercontent.com/aida/ALJJyrB6XgTw3BrFyMH_hFIYxtfe1rzHWS9Dsy7NjUFYL6qK5sq5xUWC7BpskCCSz35t9eL9rO_-THcqaArU_UZmTbtQtdTfh68_S-REdAhXdlGD2ZJ7RDbcFOY_vgS95Z8c_AGjh5xUamrTH6u4Cjydmn-Neqh_zokVtabnD8jGbEXTa9Kgp43N1Nv_n_Yiua0vhkku7Pld9ppDEN9EY45NTHHChevdUPe8SxqCv43insN8qGmRvsvSrLjrNg",
+          alt: "Portrait of Julian Mercer",
+          tags: ["Woodworking", "Chamber Music", "Coastal Trails"],
+          promptQ: "A small ritual I never skip",
+          promptA: "Putting on a vinyl record while cooking dinner from scratch, even on a Tuesday night."
+        }
+      ];
+
+      var index = 0;
+      var photoEl = document.getElementById("profile-photo");
+      var nameEl = document.getElementById("profile-name");
+      var cityEl = document.getElementById("profile-city");
+      var bioEl = document.getElementById("profile-bio");
+      var tagsEl = document.getElementById("profile-tags");
+      var promptQEl = document.getElementById("profile-prompt-question");
+      var promptAEl = document.getElementById("profile-prompt-answer");
+
+      function renderNext() {
+        index = (index + 1) % profiles.length;
+        var p = profiles[index];
+        photoEl.src = p.photo;
+        photoEl.alt = p.alt;
+        nameEl.textContent = p.name;
+        cityEl.textContent = p.city;
+        bioEl.textContent = p.bio;
+        promptQEl.textContent = p.promptQ;
+        promptAEl.textContent = p.promptA;
+        tagsEl.innerHTML = p.tags.map(function (t) {
+          return '<button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center rounded-full bg-background border border-hairline px-4 py-1.5 font-body text-label-md text-charcoal"><span data-design-text-token="label-md">' + t + '</span></button>';
+        }).join("");
+      }
+
+      document.getElementById("btn-pass").addEventListener("click", renderNext);
+      document.getElementById("btn-like").addEventListener("click", renderNext);
+    })();
+  </script>
+
+
+</body></html>

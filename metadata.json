@@ -1,0 +1,6 @@
+{
+  "name": "Kindred",
+  "description": "A slow, distraction-free dating app built for thoughtful introductions, shared rituals, and unhurried conversation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
